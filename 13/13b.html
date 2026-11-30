@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .flexbox{
+        display: flex;
+        flex-direction: row;
+        height: 50px;
+      }
+      .lightpink{
+        width: 100px;
+        background-color: lightpink;
+      }
+      .lightblue{
+        width: 200px;
+        background-color: lightblue;
+      }
+      .row1{
+        color: black;
+      }
+      .row2{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+      }
+      .row2-item{
+        color: white;
+        background-color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="flexbox">
+        <div class="lightpink">
+
+        </div>
+      <div class="lightblue">
+        <div class="row1">row1</div>
+        <div class="row2">
+          <div class="row2-item">row2</div>
+          <div class="row2-item">row2</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
